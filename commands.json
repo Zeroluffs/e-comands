@@ -3,6 +3,78 @@
   "commands": [
     {
       "id": "1",
+      "sectionTitle": "SSH",
+      "subtitle": "Connect to a VM via SSH",
+      "value": "ssh",
+      "commands": [
+        {
+          "id": "1",
+          "title": "Dev 1",
+          "subtitle": "Connect to the dev 1 environment",
+          "command": "ssh azureuser@encompass-one-vm-dev-1.eastus.cloudapp.azure.com",
+          "keywords": [
+            "ssh",
+            "dev1",
+            "dev",
+            "server",
+            "azure",
+            "vm",
+            "connect"
+          ],
+          "markdown": "# Dev 1\n\nConnect to the Dev 1 Azure VM via SSH.\n\n```bash\nssh azureuser@encompass-one-vm-dev-1.eastus.cloudapp.azure.com\n```"
+        },
+        {
+          "id": "2",
+          "title": "Dev 2",
+          "subtitle": "Connect to the dev 2 environment",
+          "command": "ssh azureuser@encompass-one-vm-dev-2.eastus.cloudapp.azure.com",
+          "keywords": [
+            "ssh",
+            "dev2",
+            "dev",
+            "server",
+            "azure",
+            "vm",
+            "connect"
+          ],
+          "markdown": "# Dev 2\n\nConnect to the Dev 2 Azure VM via SSH.\n\n```bash\nssh azureuser@encompass-one-vm-dev-2.eastus.cloudapp.azure.com\n```"
+        },
+        {
+          "id": "3",
+          "title": "Dev 3",
+          "subtitle": "Connect to the dev 3 environment",
+          "command": "ssh azureuser@encompass-one-vm-dev-3.eastus.cloudapp.azure.com",
+          "keywords": [
+            "ssh",
+            "dev3",
+            "dev",
+            "server",
+            "azure",
+            "vm",
+            "connect"
+          ],
+          "markdown": "# Dev 3\n\nConnect to the Dev 3 Azure VM via SSH.\n\n```bash\nssh azureuser@encompass-one-vm-dev-3.eastus.cloudapp.azure.com\n```"
+        },
+        {
+          "id": "4",
+          "title": "Staging",
+          "subtitle": "Connect to the staging environment",
+          "command": "ssh azureuser@encompass-one-vm-stage.eastus.cloudapp.azure.com",
+          "keywords": [
+            "ssh",
+            "staging",
+            "stage",
+            "server",
+            "azure",
+            "vm",
+            "connect"
+          ],
+          "markdown": "# Staging\n\nConnect to the Staging Azure VM via SSH.\n\n```bash\nssh azureuser@encompass-one-vm-stage.eastus.cloudapp.azure.com\n```"
+        }
+      ]
+    },
+    {
+      "id": "2",
       "sectionTitle": "Docker",
       "subtitle": "Manage Docker containers",
       "commands": [
@@ -88,7 +160,7 @@
       "value": "docker"
     },
     {
-      "id": "2",
+      "id": "3",
       "sectionTitle": "Artisan",
       "subtitle": "Run Laravel Artisan commands",
       "commands": [
@@ -128,7 +200,7 @@
       "value": "artisan"
     },
     {
-      "id": "3",
+      "id": "4",
       "sectionTitle": "Deploy",
       "subtitle": "Build and deploy the application",
       "commands": [
@@ -185,7 +257,7 @@
       "value": "deploy"
     },
     {
-      "id": "4",
+      "id": "5",
       "sectionTitle": "Install",
       "subtitle": "Install packages via Composer or npm",
       "commands": [
@@ -225,7 +297,7 @@
       "value": "install"
     },
     {
-      "id": "5",
+      "id": "6",
       "sectionTitle": "EAS Build",
       "subtitle": "Build the mobile app with EAS",
       "commands": [
@@ -363,7 +435,7 @@
       "value": "eas-build"
     },
     {
-      "id": "6",
+      "id": "7",
       "sectionTitle": "EAS Submit",
       "subtitle": "Submit latest builds to app stores",
       "commands": [
