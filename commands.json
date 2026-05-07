@@ -11,6 +11,15 @@
           "title": "Up",
           "subtitle": "Start all containers in detached mode",
           "command": "encompass up",
+          "keywords": [
+            "up",
+            "start",
+            "run",
+            "launch",
+            "docker",
+            "compose",
+            "detach"
+          ],
           "markdown": "# Up\n\nStarts all Docker containers in detached mode.\n\n```bash\nencompass up\n```\n\n> Equivalent to `docker compose up -d`"
         },
         {
@@ -18,6 +27,14 @@
           "title": "Down",
           "subtitle": "Stop and remove all containers",
           "command": "encompass down",
+          "keywords": [
+            "down",
+            "stop",
+            "remove",
+            "kill",
+            "docker",
+            "compose"
+          ],
           "markdown": "# Down\n\nStops and removes all running Docker containers.\n\n```bash\nencompass down\n```\n\n> Equivalent to `docker compose down`"
         },
         {
@@ -25,6 +42,14 @@
           "title": "Restart API",
           "subtitle": "Restart the API container",
           "command": "encompass rapi",
+          "keywords": [
+            "restart",
+            "api",
+            "rapi",
+            "docker",
+            "container",
+            "refresh"
+          ],
           "markdown": "# Restart API\n\nRestarts the `api` Docker container.\n\n```bash\nencompass rapi\n```\n\n> Equivalent to `docker compose restart api`"
         },
         {
@@ -32,6 +57,15 @@
           "title": "Restart UI",
           "subtitle": "Restart the UI container",
           "command": "encompass rui",
+          "keywords": [
+            "restart",
+            "ui",
+            "rui",
+            "docker",
+            "container",
+            "frontend",
+            "refresh"
+          ],
           "markdown": "# Restart UI\n\nRestarts the `ui` Docker container.\n\n```bash\nencompass rui\n```\n\n> Equivalent to `docker compose restart ui`"
         },
         {
@@ -39,9 +73,19 @@
           "title": "Bash",
           "subtitle": "Open a bash shell inside the API container",
           "command": "encompass bash",
+          "keywords": [
+            "bash",
+            "shell",
+            "exec",
+            "terminal",
+            "api",
+            "docker",
+            "access"
+          ],
           "markdown": "# Bash\n\nOpens an interactive bash shell inside the running `api` container.\n\n```bash\nencompass bash\n```\n\n> Equivalent to `docker compose exec api bash`"
         }
-      ]
+      ],
+      "value": "docker"
     },
     {
       "id": "2",
@@ -53,6 +97,14 @@
           "title": "Migrate",
           "subtitle": "Run database migrations",
           "command": "encompass migrate",
+          "keywords": [
+            "migrate",
+            "migration",
+            "database",
+            "db",
+            "artisan",
+            "schema"
+          ],
           "markdown": "# Migrate\n\nRuns all pending Laravel database migrations.\n\n```bash\nencompass migrate\n```\n\n> Equivalent to `./scripts/artisan migrate`"
         },
         {
@@ -60,9 +112,20 @@
           "title": "Clear Caches",
           "subtitle": "Clear all caches and rebuild config",
           "command": "encompass clearc",
+          "keywords": [
+            "cache",
+            "clear",
+            "config",
+            "route",
+            "view",
+            "artisan",
+            "flush",
+            "rebuild"
+          ],
           "markdown": "# Clear Caches\n\nClears all Laravel caches and rebuilds the config cache.\n\n```bash\nencompass clearc\n```\n\nRuns the following in sequence:\n\n```bash\n./scripts/artisan cache:clear\n./scripts/artisan config:clear\n./scripts/artisan route:clear\n./scripts/artisan view:clear\n./scripts/artisan config:cache\n```"
         }
-      ]
+      ],
+      "value": "artisan"
     },
     {
       "id": "3",
@@ -74,6 +137,16 @@
           "title": "Deploy All",
           "subtitle": "Build and deploy both backend and frontend",
           "command": "encompass bdep",
+          "keywords": [
+            "deploy",
+            "build",
+            "all",
+            "full",
+            "backend",
+            "frontend",
+            "release",
+            "ship"
+          ],
           "markdown": "# Deploy All\n\nBuilds and deploys both the backend and frontend.\n\n```bash\nencompass bdep\n```\n\nRuns the following in sequence:\n\n```bash\n./scripts/build backend\n./scripts/build frontend\n./scripts/deploy backend\n./scripts/deploy frontend\n```"
         },
         {
@@ -81,6 +154,15 @@
           "title": "Deploy Backend",
           "subtitle": "Build and deploy the backend only",
           "command": "encompass bdepb",
+          "keywords": [
+            "deploy",
+            "build",
+            "backend",
+            "api",
+            "laravel",
+            "php",
+            "server"
+          ],
           "markdown": "# Deploy Backend\n\nBuilds and deploys the backend only.\n\n```bash\nencompass bdepb\n```\n\nRuns the following in sequence:\n\n```bash\n./scripts/build backend\n./scripts/deploy backend\n```"
         },
         {
@@ -88,9 +170,19 @@
           "title": "Deploy Frontend",
           "subtitle": "Build and deploy the frontend only",
           "command": "encompass bdepf",
+          "keywords": [
+            "deploy",
+            "build",
+            "frontend",
+            "ui",
+            "react",
+            "web",
+            "client"
+          ],
           "markdown": "# Deploy Frontend\n\nBuilds and deploys the frontend only.\n\n```bash\nencompass bdepf\n```\n\nRuns the following in sequence:\n\n```bash\n./scripts/build frontend\n./scripts/deploy frontend\n```"
         }
-      ]
+      ],
+      "value": "deploy"
     },
     {
       "id": "4",
@@ -102,6 +194,15 @@
           "title": "Install PHP Package",
           "subtitle": "Install a PHP package via Composer",
           "command": "encompass installf vendor/package",
+          "keywords": [
+            "install",
+            "composer",
+            "php",
+            "package",
+            "vendor",
+            "require",
+            "laravel"
+          ],
           "markdown": "# Install PHP Package\n\nInstalls a PHP package via Composer inside the Docker container.\n\n```bash\nencompass installf vendor/package\n```\n\n**Example:**\n\n```bash\nencompass installf laravel/telescope\n```\n\n> Equivalent to `./scripts/composer require vendor/package`"
         },
         {
@@ -109,9 +210,19 @@
           "title": "Install JS Package",
           "subtitle": "Install a JavaScript package via npm",
           "command": "encompass installb package-name",
+          "keywords": [
+            "install",
+            "npm",
+            "javascript",
+            "package",
+            "node",
+            "js",
+            "dependency"
+          ],
           "markdown": "# Install JS Package\n\nInstalls a JavaScript package via npm inside the Docker container.\n\n```bash\nencompass installb package-name\n```\n\n**Example:**\n\n```bash\nencompass installb axios\n```\n\n> Equivalent to `./scripts/npm install package-name`"
         }
-      ]
+      ],
+      "value": "install"
     },
     {
       "id": "5",
@@ -123,6 +234,15 @@
           "title": "Production iOS",
           "subtitle": "Build production build for iOS",
           "command": "encompass bpi",
+          "keywords": [
+            "build",
+            "production",
+            "ios",
+            "apple",
+            "eas",
+            "release",
+            "store"
+          ],
           "markdown": "# Production iOS\n\nTriggers a production EAS build for iOS with cache cleared.\n\n```bash\nencompass bpi\n```\n\n> Equivalent to `eas build --profile production --clear-cache --platform ios`"
         },
         {
@@ -130,6 +250,15 @@
           "title": "Production Android",
           "subtitle": "Build production build for Android",
           "command": "encompass bpa",
+          "keywords": [
+            "build",
+            "production",
+            "android",
+            "google",
+            "eas",
+            "release",
+            "store"
+          ],
           "markdown": "# Production Android\n\nTriggers a production EAS build for Android with cache cleared.\n\n```bash\nencompass bpa\n```\n\n> Equivalent to `eas build --profile production --clear-cache --platform android`"
         },
         {
@@ -137,6 +266,16 @@
           "title": "Production iOS + Android",
           "subtitle": "Build production for both platforms",
           "command": "encompass bpall",
+          "keywords": [
+            "build",
+            "production",
+            "ios",
+            "android",
+            "all",
+            "both",
+            "eas",
+            "release"
+          ],
           "markdown": "# Production iOS + Android\n\nTriggers production EAS builds for both iOS and Android sequentially.\n\n```bash\nencompass bpall\n```\n\nRuns the following in sequence:\n\n```bash\neas build --profile production --clear-cache --platform ios\neas build --profile production --clear-cache --platform android\n```"
         },
         {
@@ -144,6 +283,15 @@
           "title": "Preview iOS",
           "subtitle": "Build preview build for iOS",
           "command": "encompass bvi",
+          "keywords": [
+            "build",
+            "preview",
+            "ios",
+            "apple",
+            "eas",
+            "staging",
+            "test"
+          ],
           "markdown": "# Preview iOS\n\nTriggers a preview EAS build for iOS with cache cleared.\n\n```bash\nencompass bvi\n```\n\n> Equivalent to `eas build --profile preview --clear-cache --platform ios`"
         },
         {
@@ -151,6 +299,15 @@
           "title": "Preview Android",
           "subtitle": "Build preview build for Android",
           "command": "encompass bva",
+          "keywords": [
+            "build",
+            "preview",
+            "android",
+            "google",
+            "eas",
+            "staging",
+            "test"
+          ],
           "markdown": "# Preview Android\n\nTriggers a preview EAS build for Android with cache cleared.\n\n```bash\nencompass bva\n```\n\n> Equivalent to `eas build --profile preview --clear-cache --platform android`"
         },
         {
@@ -158,13 +315,32 @@
           "title": "Dev Simulator iOS",
           "subtitle": "Build development simulator build for iOS",
           "command": "encompass bdsi",
-          "markdown": "# Dev Simulator iOS\n\nBuilds a development simulator build for iOS — runs in the Xcode Simulator, no physical device needed.\n\n```bash\nencompass bdsi\n```\n\n> Equivalent to `eas build --profile development-simulator --clear-cache --platform ios`"
+          "keywords": [
+            "build",
+            "development",
+            "simulator",
+            "ios",
+            "xcode",
+            "eas",
+            "local",
+            "dev"
+          ],
+          "markdown": "# Dev Simulator iOS\n\nBuilds a development simulator build for iOS \u2014 runs in the Xcode Simulator, no physical device needed.\n\n```bash\nencompass bdsi\n```\n\n> Equivalent to `eas build --profile development-simulator --clear-cache --platform ios`"
         },
         {
           "id": "7",
           "title": "Development iOS",
           "subtitle": "Build development build for iOS",
           "command": "encompass bdi",
+          "keywords": [
+            "build",
+            "development",
+            "ios",
+            "device",
+            "eas",
+            "debug",
+            "dev"
+          ],
           "markdown": "# Development iOS\n\nBuilds a development build for a physical iOS device.\n\n```bash\nencompass bdi\n```\n\n> Equivalent to `eas build --profile development --clear-cache --platform ios`"
         },
         {
@@ -172,9 +348,19 @@
           "title": "Development Android",
           "subtitle": "Build development build for Android",
           "command": "encompass bda",
+          "keywords": [
+            "build",
+            "development",
+            "android",
+            "device",
+            "eas",
+            "debug",
+            "dev"
+          ],
           "markdown": "# Development Android\n\nBuilds a development build for a physical Android device.\n\n```bash\nencompass bda\n```\n\n> Equivalent to `eas build --profile development --clear-cache --platform android`"
         }
-      ]
+      ],
+      "value": "eas-build"
     },
     {
       "id": "6",
@@ -186,6 +372,16 @@
           "title": "Submit iOS",
           "subtitle": "Submit the latest iOS build to the App Store",
           "command": "encompass spi",
+          "keywords": [
+            "submit",
+            "ios",
+            "apple",
+            "app store",
+            "upload",
+            "publish",
+            "release",
+            "eas"
+          ],
           "markdown": "# Submit iOS\n\nSubmits the latest iOS build to the App Store via EAS.\n\n```bash\nencompass spi\n```\n\n> Equivalent to `eas submit -p ios --latest`\n\n> Make sure the build has completed successfully before submitting."
         },
         {
@@ -193,9 +389,20 @@
           "title": "Submit Android",
           "subtitle": "Submit the latest Android build to the Play Store",
           "command": "encompass spa",
+          "keywords": [
+            "submit",
+            "android",
+            "google",
+            "play store",
+            "upload",
+            "publish",
+            "release",
+            "eas"
+          ],
           "markdown": "# Submit Android\n\nSubmits the latest Android build to the Play Store via EAS.\n\n```bash\nencompass spa\n```\n\n> Equivalent to `eas submit -p android --latest`\n\n> Make sure the build has completed successfully before submitting."
         }
-      ]
+      ],
+      "value": "eas-submit"
     }
   ]
 }
