@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "commands": [
+  {
+    "id": "1",
+    "sectionTitle": "Docker",
+    "subtitle": "Manage Docker containers",
+    "commands": [
+      {
+        "id": "1",
+        "title": "Up",
+        "subtitle": "Start all containers in detached mode",
+        "command": "encompass up"
+      },
+      {
+        "id": "2",
+        "title": "Down",
+        "subtitle": "Stop and remove all containers",
+        "command": "encompass down"
+      },
+      {
+        "id": "3",
+        "title": "Restart API",
+        "subtitle": "Restart the API container",
+        "command": "encompass rapi"
+      },
+      {
+        "id": "4",
+        "title": "Restart UI",
+        "subtitle": "Restart the UI container",
+        "command": "encompass rui"
+      },
+      {
+        "id": "5",
+        "title": "Bash",
+        "subtitle": "Open a bash shell inside the API container",
+        "command": "encompass bash"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "sectionTitle": "Artisan",
+    "subtitle": "Run Laravel Artisan commands",
+    "commands": [
+      {
+        "id": "1",
+        "title": "Migrate",
+        "subtitle": "Run database migrations",
+        "command": "encompass migrate"
+      },
+      {
+        "id": "2",
+        "title": "Clear Caches",
+        "subtitle": "Clear all caches and rebuild config",
+        "command": "encompass clearc"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "sectionTitle": "Deploy",
+    "subtitle": "Build and deploy the application",
+    "commands": [
+      {
+        "id": "1",
+        "title": "Deploy All",
+        "subtitle": "Build and deploy both backend and frontend",
+        "command": "encompass bdep"
+      },
+      {
+        "id": "2",
+        "title": "Deploy Backend",
+        "subtitle": "Build and deploy the backend only",
+        "command": "encompass bdepb"
+      },
+      {
+        "id": "3",
+        "title": "Deploy Frontend",
+        "subtitle": "Build and deploy the frontend only",
+        "command": "encompass bdepf"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "sectionTitle": "Install",
+    "subtitle": "Install packages via Composer or npm",
+    "commands": [
+      {
+        "id": "1",
+        "title": "Install PHP Package",
+        "subtitle": "Install a PHP package via Composer",
+        "command": "encompass installf vendor/package"
+      },
+      {
+        "id": "2",
+        "title": "Install JS Package",
+        "subtitle": "Install a JavaScript package via npm",
+        "command": "encompass installb package-name"
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "sectionTitle": "EAS Build",
+    "subtitle": "Build the mobile app with EAS",
+    "commands": [
+      {
+        "id": "1",
+        "title": "Production iOS",
+        "subtitle": "Build production build for iOS",
+        "command": "encompass bpi"
+      },
+      {
+        "id": "2",
+        "title": "Production Android",
+        "subtitle": "Build production build for Android",
+        "command": "encompass bpa"
+      },
+      {
+        "id": "3",
+        "title": "Production iOS + Android",
+        "subtitle": "Build production for both platforms",
+        "command": "encompass bpall"
+      },
+      {
+        "id": "4",
+        "title": "Preview iOS",
+        "subtitle": "Build preview build for iOS",
+        "command": "encompass bvi"
+      },
+      {
+        "id": "5",
+        "title": "Preview Android",
+        "subtitle": "Build preview build for Android",
+        "command": "encompass bva"
+      },
+      {
+        "id": "6",
+        "title": "Dev Simulator iOS",
+        "subtitle": "Build development simulator build for iOS",
+        "command": "encompass bdsi"
+      },
+      {
+        "id": "7",
+        "title": "Development iOS",
+        "subtitle": "Build development build for iOS",
+        "command": "encompass bdi"
+      },
+      {
+        "id": "8",
+        "title": "Development Android",
+        "subtitle": "Build development build for Android",
+        "command": "encompass bda"
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "sectionTitle": "EAS Submit",
+    "subtitle": "Submit latest builds to app stores",
+    "commands": [
+      {
+        "id": "1",
+        "title": "Submit iOS",
+        "subtitle": "Submit the latest iOS build to the App Store",
+        "command": "encompass spi"
+      },
+      {
+        "id": "2",
+        "title": "Submit Android",
+        "subtitle": "Submit the latest Android build to the Play Store",
+        "command": "encompass spa"
+      }
+    ]
+  }
+  ]
+}
